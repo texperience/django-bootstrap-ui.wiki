@@ -1,0 +1,20 @@
+Release checklist
+=================
+
+Before release
+--------------
+* Check version number in ``bootstrap_ui/__init__.py``
+* Complete release document ``docs/releases/<<current>>.rst``
+* Complete ``CHANGELOG.txt``
+
+Perform release
+---------------
+* Check latest master build on Travis CI for success
+* Add release tag on GitHub with changelog as description
+
+After release
+-------------
+* Update version number in ``bootstrap_ui/__init__.py``
+* Add release document ``docs/releases/<<next>>.rst``
+* Add document to ``docs/releases/index.rst``
+* Prepare ``CHANGELOG.txt``
