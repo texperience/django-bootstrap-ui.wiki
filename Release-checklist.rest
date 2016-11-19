@@ -10,7 +10,8 @@ Before release
 Perform release
 ---------------
 * Check latest master build on Travis CI for success
-* Add release tag on GitHub with changelog as description
+* Add release tag on GitHub with current changelog as description
+* Close current GitHub milestone
 
 After release
 -------------
@@ -18,3 +19,4 @@ After release
 * Add release document ``docs/releases/<<next>>.rst``
 * Add document to ``docs/releases/index.rst``
 * Prepare ``CHANGELOG.txt``
+* Add new GitHub milestone
