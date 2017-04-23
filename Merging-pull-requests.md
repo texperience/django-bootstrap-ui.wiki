@@ -1,6 +1,3 @@
-Merging pull requests
-=====================
-
 This approach is based on the well-proven procedure used by [the Wagtail project](http://wagtail.readthedocs.io/en/stable/contributing/committing.html) and is documented there in great detail.
 
 * Check out the code locally
